@@ -76,35 +76,6 @@ Charging Station Recommendation
 
 ---
 
-## 📂 Project Structure
-
-```text
-EV-Charging-Demand-Prediction/
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── models/
-│
-├── scripts/
-│   ├── preprocess.py
-│   ├── train.py
-│   ├── predict.py
-│   └── recommend.py
-│
-├── results/
-│   ├── predictions/
-│   ├── recommendations/
-│   └── recommendation_map.html
-│
-├── requirements.txt
-├── README.md
-└── LICENSE
-```
-
----
-
 ## ⚙️ Installation
 
 Clone the repository:
